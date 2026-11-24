@@ -1,0 +1,7 @@
+Kerala,50
+Delhi,40
+J&K,10
+Assam,15
+Tamil Nadu,30
+West Bengal,25
+Maharashtra,45
